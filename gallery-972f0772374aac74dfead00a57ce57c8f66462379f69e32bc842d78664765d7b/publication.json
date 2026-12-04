@@ -1,0 +1,12 @@
+{
+  "schema": "atlantis-gallery-publication/1",
+  "approval_digest": "972f0772374aac74dfead00a57ce57c8f66462379f69e32bc842d78664765d7b",
+  "files": [
+    {
+      "file": "preview/cutlery.glb",
+      "bytes": 2658216,
+      "sha256": "76c1632c5fe24d13e567be97915c5c6a03e6efbc55c925b7193a6341997379da",
+      "destination": "creator-pages"
+    }
+  ]
+}
